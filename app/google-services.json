@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "713423159229",
+    "project_id": "track-location-e3816",
+    "storage_bucket": "track-location-e3816.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713423159229:android:e8a355c99d15d21fe81cd4",
+        "android_client_info": {
+          "package_name": "com.waqar.tracklocation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfVH6P3Sr1GehLjdIqCsm3uDUoaQk521o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
